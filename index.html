@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chass</title>
+    <style>
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+        background: #eee;
+      }
+      .chessboard {
+         display: grid;
+      grid-template-columns: repeat(8, 90px);
+      grid-template-rows: repeat(8, 90px);
+      border: 2px solid black;
+      }
+      .chessboard div {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: grab;
+      font-size: 48px;
+      text-shadow: 2px 1px white;
+      }
+      .a {
+        background-color: white;
+        width: 100%;
+      }
+      .b {
+        background-color: black;
+      }
+      @media(max-width: 720px){
+      .chessboard {
+        grid-template-columns: repeat(8, 50px);
+        grid-template-rows: repeat(8, 50px);
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <div class="chessboard">
+      <div class="a">&#9820;</div>
+      <div class="b">&#9822;</div>
+      <div class="a">&#9821;</div>
+      <div class="b">&#9819;</div>
+      <div class="a">&#9818;</div>
+      <div class="b">&#9821;</div>
+      <div class="a">&#9822;</div>
+      <div class="b">&#9820;</div>
+
+      <div class="b">&#9823;</div>
+      <div class="a">&#9823;</div>
+      <div class="b">&#9823;</div>
+      <div class="a">&#9823;</div>
+      <div class="b">&#9823;</div>
+      <div class="a">&#9823;</div>
+      <div class="b">&#9823;</div>
+      <div class="a">&#9823;</div>
+
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+      <div class="b"></div>
+      <div class="a"></div>
+
+      <div class="a">&#9823;</div>
+      <div class="b">&#9823;</div>
+      <div class="a">&#9823;</div>
+      <div class="b">&#9823;</div>
+      <div class="a">&#9823;</div>
+      <div class="b">&#9823;</div>
+      <div class="a">&#9823;</div>
+      <div class="b">&#9823;</div>
+
+      <div class="b">&#9820;</div>
+      <div class="a">&#9814;</div>
+      <div class="b">&#9821;</div>
+      <div class="a">&#9819;</div>
+      <div class="b">&#9818;</div>
+      <div class="a">&#9821;</div>
+      <div class="b">&#9814;</div>
+      <div class="a">&#9820;</div>
+    </div>
+  </body>
+</html>
